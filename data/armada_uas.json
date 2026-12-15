@@ -1,0 +1,38 @@
+{
+  "catatan": "ASUMSI: Data armada awal UAS. Status ambulans: siap, dipakai, diperbaiki, rusak. Status dokter: siap, bertugas.",
+  "stasiun": [
+    {
+      "id": "ST1",
+      "nama": "Stasiun 1",
+      "ambulans": [
+        {"id": "A1", "status": "siap"},
+        {"id": "A2", "status": "siap"}
+      ]
+    },
+    {
+      "id": "ST2",
+      "nama": "Stasiun 2",
+      "ambulans": [
+        {"id": "A3", "status": "siap"},
+        {"id": "A4", "status": "siap"}
+      ]
+    }
+  ],
+  "rumah_sakit": [
+    {
+      "id": "RS1",
+      "nama": "RS 1",
+      "dokter": {"id": "D1", "nama": "Dokter Terbang RS 1", "status": "siap"}
+    },
+    {
+      "id": "RS2",
+      "nama": "RS 2",
+      "dokter": {"id": "D2", "nama": "Dokter Terbang RS 2", "status": "siap"}
+    },
+    {
+      "id": "RS3",
+      "nama": "RS 3",
+      "dokter": {"id": "D3", "nama": "Dokter Terbang RS 3", "status": "siap"}
+    }
+  ]
+}

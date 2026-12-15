@@ -1,0 +1,24 @@
+# Dependensi AmbuRoute UAS
+# Jalankan: pip install -r requirements.txt
+
+# Graf dan A*
+networkx==3.3
+
+# Bayesian Network (opsional - ada fallback dict Python jika gagal install)
+pgmpy==0.1.26
+
+# Olah data
+pandas==2.2.2
+
+# Pengujian
+pytest==8.2.2
+
+# Antarmuka dan visualisasi interaktif offline
+streamlit==1.56.0
+plotly==6.7.0
+pyarrow==17.0.0
+
+# Pendukung
+matplotlib==3.9.0
+numpy==1.26.4
+scipy==1.13.1

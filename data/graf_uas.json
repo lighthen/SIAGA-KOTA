@@ -1,0 +1,41 @@
+{
+  "catatan": "ASUMSI: Graf UAS 14 simpul dengan nama generik dan kecepatan lancar 40 km/jam.",
+  "simpul": [
+    {"id": "ST1", "nama": "Stasiun 1", "koordinat": {"x": -4.0, "y": 1.0}, "jenis": "stasiun"},
+    {"id": "ST2", "nama": "Stasiun 2", "koordinat": {"x": 5.0, "y": 1.5}, "jenis": "stasiun"},
+    {"id": "RS1", "nama": "RS 1", "koordinat": {"x": 0.5, "y": 3.2}, "jenis": "rs"},
+    {"id": "RS2", "nama": "RS 2", "koordinat": {"x": 5.2, "y": -1.5}, "jenis": "rs"},
+    {"id": "RS3", "nama": "RS 3", "koordinat": {"x": -0.5, "y": -3.5}, "jenis": "rs"},
+    {"id": "J1", "nama": "Persimpangan Taman Simpang Lima", "koordinat": {"x": -2.0, "y": 1.0}, "jenis": "persimpangan"},
+    {"id": "J2", "nama": "Persimpangan Bunderan Mangga", "koordinat": {"x": 0.5, "y": 1.0}, "jenis": "persimpangan"},
+    {"id": "J3", "nama": "Persimpangan Simpang Tiga ABC", "koordinat": {"x": 3.0, "y": 0.5}, "jenis": "persimpangan"},
+    {"id": "J4", "nama": "Persimpangan Simpang Tiga Majakerta", "koordinat": {"x": 1.5, "y": -2.0}, "jenis": "persimpangan"},
+    {"id": "P1", "nama": "Kecamatan Losarang", "koordinat": {"x": -2.0, "y": 3.0}, "jenis": "permukiman"},
+    {"id": "P2", "nama": "Kecamatan Indramayu", "koordinat": {"x": -1.0, "y": -1.0}, "jenis": "permukiman"},
+    {"id": "P3", "nama": "Kecamatan Jatibarang", "koordinat": {"x": 2.5, "y": 2.5}, "jenis": "permukiman"},
+    {"id": "P4", "nama": "Kecamatan Kandanghaur", "koordinat": {"x": 3.5, "y": -2.5}, "jenis": "permukiman"},
+    {"id": "P5", "nama": "Kecamatan Haurgeulis", "koordinat": {"x": 1.5, "y": -4.2}, "jenis": "permukiman"}
+  ],
+  "ruas": [
+    {"id": "ST1-J1", "dari": "ST1", "ke": "J1", "jarak_km": 2.2, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J1-P1", "dari": "J1", "ke": "P1", "jarak_km": 2.2, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "J1-P2", "dari": "J1", "ke": "P2", "jarak_km": 2.5, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "J1-J2", "dari": "J1", "ke": "J2", "jarak_km": 2.8, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "P2-J2", "dari": "P2", "ke": "J2", "jarak_km": 2.8, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "P2-J4", "dari": "P2", "ke": "J4", "jarak_km": 3.0, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "P2-RS3", "dari": "P2", "ke": "RS3", "jarak_km": 2.8, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J2-RS1", "dari": "J2", "ke": "RS1", "jarak_km": 2.4, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J2-P3", "dari": "J2", "ke": "P3", "jarak_km": 2.8, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "P3-RS1", "dari": "P3", "ke": "RS1", "jarak_km": 2.4, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "J2-J3", "dari": "J2", "ke": "J3", "jarak_km": 2.8, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "P3-J3", "dari": "P3", "ke": "J3", "jarak_km": 2.3, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "P3-ST2", "dari": "P3", "ke": "ST2", "jarak_km": 3.0, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J3-ST2", "dari": "J3", "ke": "ST2", "jarak_km": 2.5, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J3-RS2", "dari": "J3", "ke": "RS2", "jarak_km": 3.2, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J3-J4", "dari": "J3", "ke": "J4", "jarak_km": 3.2, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J4-RS3", "dari": "J4", "ke": "RS3", "jarak_km": 2.8, "tipe": "utama", "kecepatan_kmh": 40},
+    {"id": "J4-P4", "dari": "J4", "ke": "P4", "jarak_km": 2.3, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "P4-RS2", "dari": "P4", "ke": "RS2", "jarak_km": 2.2, "tipe": "lokal", "kecepatan_kmh": 40},
+    {"id": "J4-P5", "dari": "J4", "ke": "P5", "jarak_km": 2.4, "tipe": "lokal", "kecepatan_kmh": 40}
+  ]
+}

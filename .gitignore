@@ -1,0 +1,55 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ===== Cache pengujian =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Hasil generate saat runtime =====
+# basis_pengetahuan.md diekspor otomatis oleh aplikasi/tes
+dokumen/
+
+# ===== Virtual environment =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Streamlit =====
+.streamlit/
+
+# ===== Editor / IDE =====
+.idea/
+.vscode/
+*.swp
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Folder internal / persiapan =====
+persiapan_uas/
+
+# ===== Environment / rahasia & file sensitif =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*secret*
+*credential*
+*.log
+*.sqlite
+*.db
