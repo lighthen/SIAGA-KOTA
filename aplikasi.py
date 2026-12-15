@@ -1,7 +1,3 @@
-"""
-aplikasi.py — Ruang kendali dispatch AmbuRoute (UAS Kecerdasan Buatan).
-"""
-
 import json
 import os
 import sys
